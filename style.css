@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BATIPRO INGÉNIERIE | Génie civil</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">BATIPRO <span>INGÉNIERIE</span></div>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#apropos">À propos</a>
+            <a href="#services">Services</a>
+            <a href="#projets">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="accueil">
+            <div class="hero-content">
+                <p class="surtitle">BUREAU D'ÉTUDES • GÉNIE CIVIL</p>
+                <h1>Construire aujourd'hui,<br>penser à demain.</h1>
+                <p>
+                    BATIPRO INGÉNIERIE vous accompagne dans vos projets
+                    de construction, d'études techniques et d'infrastructures
+                    avec des solutions fiables et innovantes.
+                </p>
+                <a class="btn" href="#services">Découvrir nos services</a>
+            </div>
+        </section>
+
+        <section class="section about" id="apropos">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85"
+                     alt="Architecture moderne d'un bâtiment">
+            </div>
+            <div class="about-text">
+                <p class="surtitle">QUI SOMMES-NOUS ?</p>
+                <h2>À propos de BATIPRO INGÉNIERIE</h2>
+                <p>
+                    BATIPRO INGÉNIERIE est un bureau d'études spécialisé
+                    dans le domaine du génie civil et du bâtiment.
+                    Nous proposons un accompagnement technique adapté
+                    aux besoins des particuliers, des entreprises et des
+                    professionnels de la construction.
+                </p>
+                <p>
+                    Notre objectif est de contribuer à la réalisation
+                    de projets durables, fonctionnels, économiques et
+                    conformes aux exigences techniques.
+                </p>
+                <a class="text-link" href="#contact">Parlons de votre projet →</a>
+            </div>
+        </section>
+
+        <section class="section services" id="services">
+            <div class="section-heading">
+                <p class="surtitle">NOS DOMAINES D'EXPERTISE</p>
+                <h2>Nos services</h2>
+                <p>Des solutions techniques pour chaque étape de votre projet.</p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=85"
+                         alt="Chantier de construction">
+                    <div class="card-content">
+                        <h3>Études de structures</h3>
+                        <p>
+                            Études et dimensionnement des structures en
+                            béton armé et en charpente métallique,
+                            descente de charges et pré-dimensionnement.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85"
+                         alt="Espace de travail pour la conception BIM">
+                    <div class="card-content">
+                        <h3>BIM et modélisation 3D</h3>
+                        <p>
+                            Modélisation numérique des bâtiments,
+                            réalisation de maquettes BIM sur Revit
+                            et coordination des différentes disciplines.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85"
+                         alt="Route et infrastructure">
+                    <div class="card-content">
+                        <h3>Infrastructure et VRD</h3>
+                        <p>
+                            Études routières, aménagements extérieurs,
+                            profils en long, profils en travers et
+                            projets de voirie et réseaux divers.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85"
+                         alt="Suivi d'un chantier">
+                    <div class="card-content">
+                        <h3>Suivi de chantier</h3>
+                        <p>
+                            Assistance technique, suivi de l'avancement,
+                            contrôle des travaux et préparation de
+                            rapports de chantier.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85"
+                         alt="Plans architecturaux">
+                    <div class="card-content">
+                        <h3>Plans et conception</h3>
+                        <p>
+                            Élaboration et mise à jour de plans
+                            techniques, dessins 2D et représentations
+                            3D adaptés aux besoins du projet.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="service-card">
+                    <img src="https://images.unsplash.com/photo-1590725140246-20acdee442be?auto=format&fit=crop&w=900&q=85"
+                         alt="Inspection d'un ouvrage">
+                    <div class="card-content">
+                        <h3>Diagnostic et expertise</h3>
+                        <p>
+                            Analyse de l'état des ouvrages, identification
+                            des désordres visibles et recommandations
+                            techniques adaptées.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section tools">
+            <div class="section-heading">
+                <p class="surtitle">NOS OUTILS</p>
+                <h2>Les logiciels utilisés</h2>
+                <p>Des outils professionnels au service de la précision et de la qualité.</p>
+            </div>
+            <div class="tools-list">
+                <div><strong>REVIT</strong><span>Modélisation BIM</span></div>
+                <div><strong>ROBOT</strong><span>Calcul des structures</span></div>
+                <div><strong>AUTOCAD</strong><span>Dessin technique</span></div>
+                <div><strong>PISTE</strong><span>Études routières</span></div>
+                <div><strong>GLOBAL MAPPER</strong><span>Topographie et terrain</span></div>
+            </div>
+        </section>
+
+        <section class="section projects" id="projets">
+            <div class="section-heading">
+                <p class="surtitle">NOTRE SAVOIR-FAIRE</p>
+                <h2>Exemples de projets</h2>
+                <p>Quelques domaines de projets auxquels nos services peuvent contribuer.</p>
+            </div>
+            <div class="project-grid">
+                <div class="project">
+                    <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85"
+                         alt="Projet de bâtiment moderne">
+                    <h3>Bâtiments et logements</h3>
+                </div>
+                <div class="project">
+                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=900&q=85"
+                         alt="Immeuble résidentiel">
+                    <h3>Structures en béton armé</h3>
+                </div>
+                <div class="project">
+                    <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85"
+                         alt="Infrastructure urbaine">
+                    <h3>Aménagements urbains</h3>
+                </div>
+            </div>
+            <p class="note">
+                Les images et projets présentés sont illustratifs et ne constituent
+                pas des références de réalisations réelles de l'entreprise.
+            </p>
+        </section>
+
+        <section class="quote-section">
+            <div>
+                <p class="surtitle">VOUS AVEZ UN PROJET ?</p>
+                <h2>Parlons ensemble de vos besoins.</h2>
+                <p>Décrivez votre projet et notre équipe pourra étudier votre demande.</p>
+            </div>
+            <a href="#contact" class="btn btn-light">Demander un devis</a>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="section-heading">
+                <p class="surtitle">CONTACT</p>
+                <h2>Demandez votre devis</h2>
+                <p>Remplissez le formulaire ci-dessous pour présenter votre projet.</p>
+            </div>
+
+            <form id="devisForm">
+                <div class="form-row">
+                    <div>
+                        <label for="nom">Nom complet</label>
+                        <input type="text" id="nom" placeholder="Votre nom" required>
+                    </div>
+                    <div>
+                        <label for="email">Adresse e-mail</label>
+                        <input type="email" id="email" placeholder="exemple@email.com" required>
+                    </div>
+                </div>
+
+                <label for="service">Service souhaité</label>
+                <select id="service" required>
+                    <option value="">Choisir un service</option>
+                    <option>Études de structures</option>
+                    <option>BIM et modélisation 3D</option>
+                    <option>Infrastructure et VRD</option>
+                    <option>Suivi de chantier</option>
+                    <option>Plans et conception</option>
+                    <option>Diagnostic et expertise</option>
+                </select>
+
+                <label for="message">Description de votre projet</label>
+                <textarea id="message" rows="5"
+                          placeholder="Décrivez brièvement votre besoin..." required></textarea>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn">Valider la demande</button>
+                    <button type="reset" class="btn btn-cancel">Annuler</button>
+                </div>
+                <p id="confirmation" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-logo">BATIPRO INGÉNIERIE</div>
+        <p>Des solutions techniques pour construire durablement.</p>
+        <p>Contact : contact@batipro-ingenierie.tn</p>
+        <p class="copyright">© 2026 BATIPRO INGÉNIERIE — Projet pédagogique de site web.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+3. Fichier style.css
+Ce fichier organise les couleurs, les images, les dimensions, les espacements et l'affichage sur ordinateur et téléphone.
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263445;
+    line-height: 1.7;
+    background: #ffffff;
+}
+
+.header {
+    min-height: 75px;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: #123b5d;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #d99b35;
+    font-size: 15px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #263445;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+.text-link:hover {
+    color: #d99b35;
+}
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(7, 31, 51, 0.9), rgba(7, 31, 51, 0.3)),
+        url("https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1800&q=90")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.surtitle {
+    color: #d99b35;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.surtitle) {
+    max-width: 570px;
+    margin-bottom: 28px;
+    color: #f0f2f4;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 4px;
+    padding: 13px 23px;
+    background: #d99b35;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #b87b20;
+    transform: translateY(-2px);
+}
+
+.section {
+    padding: 85px 9%;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+h2 {
+    color: #123b5d;
+    font-size: 34px;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.about-text p:not(.surtitle) {
+    margin-bottom: 15px;
+    color: #5d6873;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #123b5d;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.services,
+.projects {
+    background: #f4f7fa;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 42px;
+}
+
+.section-heading > p:last-child {
+    color: #687582;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(20, 45, 65, 0.08);
+    transition: 0.25s;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 9px 25px rgba(20, 45, 65, 0.14);
+}
+
+.service-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 23px;
+}
+
+.card-content h3,
+.project h3 {
+    color: #123b5d;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.card-content p {
+    color: #687582;
+    font-size: 14px;
+}
+
+.tools-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.tools-list div {
+    background: #f4f7fa;
+    border-bottom: 3px solid #d99b35;
+    padding: 22px 12px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.tools-list strong,
+.tools-list span {
+    display: block;
+}
+
+.tools-list strong {
+    color: #123b5d;
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.tools-list span {
+    color: #687582;
+    font-size: 12px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project {
+    background: white;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px rgba(20, 45, 65, 0.08);
+}
+
+.project img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.project h3 {
+    padding: 18px;
+    margin: 0;
+}
+
+.note {
+    text-align: center;
+    color: #687582;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.quote-section {
+    padding: 55px 9%;
+    background: #123b5d;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.quote-section h2 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.quote-section p:not(.surtitle) {
+    color: #e1e8ee;
+}
+
+.btn-light {
+    background: white;
+    color: #123b5d;
+    white-space: nowrap;
+}
+
+.btn-light:hover {
+    background: #e9edf1;
+}
+
+.contact {
+    max-width: 1000px;
+    margin: auto;
+}
+
+form {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    background: #f4f7fa;
+    border-radius: 7px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+label {
+    display: block;
+    margin: 14px 0 6px;
+    font-weight: bold;
+    font-size: 14px;
+    color: #123b5d;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd5dd;
+    border-radius: 4px;
+    background: white;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #d99b35;
+    border-color: transparent;
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.btn-cancel {
+    background: #687582;
+}
+
+.btn-cancel:hover {
+    background: #4c5863;
+}
+
+#confirmation {
+    margin-top: 15px;
+    color: #167344;
+    font-weight: bold;
+}
+
+footer {
+    background: #0c293f;
+    color: white;
+    text-align: center;
+    padding: 38px 20px;
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #dce4eb;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #aab8c4;
+}
+
+@media (max-width: 900px) {
+    .header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tools-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .section {
+        padding: 55px 6%;
+    }
+
+    .about,
+    .service-grid,
+    .project-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 260px;
+    }
+
+    .hero {
+        min-height: 470px;
+        padding: 55px 7%;
+    }
+
+    .quote-section {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tools-list {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+}
